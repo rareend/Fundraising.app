@@ -1,0 +1,6 @@
+{
+  "name": "Parceiros da Missão",
+  "description": "Gestão ministerial na nuvem para acompanhamento de parceiros, ofertas, orações e avisos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
